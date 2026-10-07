@@ -61,7 +61,14 @@
     button,a,input{touch-action:manipulation}
     .brand,.actions{flex:0 0 auto}
     .pill,.card,.contact,.repo-card,.project-toolbar,.search-box{min-width:0}
+    .hero-grid>*{min-width:0;max-width:100%}
+    .code,pre{min-width:0;max-width:100%}
+    .code pre{direction:ltr;text-align:left}
     h1,h2,h3,h4,p,.pill span,.btn,.repo-filter{overflow-wrap:anywhere}
+    html,body{max-width:100%;overflow-x:clip}
+    .skip{position:fixed;inset-block-start:8px;inset-inline-start:12px;left:auto;z-index:1000;opacity:0;pointer-events:none;transform:translateY(-150%)}
+    .skip:focus{left:auto;top:auto}
+    .skip:focus-visible{opacity:1;pointer-events:auto;transform:none;background:white;color:#020617;padding:10px 14px;border-radius:10px}
     @media(max-width:720px){
       .container{width:min(100% - 28px,1180px)}
       .nav{min-height:64px;gap:10px}.brand{font-size:1rem}.actions{gap:6px}
@@ -79,6 +86,8 @@
       .repo-filter{min-height:44px;padding:8px}.results-row{flex-wrap:wrap}.repo-card{min-height:auto}
       .job{gap:8px}.contact{padding:28px 20px;border-radius:24px}.contact h2{font-size:clamp(2rem,10vw,3rem)}
       .contact .cta .btn{flex-basis:calc(50% - 5px)}footer{padding:24px 0}.footer-row{align-items:flex-start;flex-direction:column}
+      .reveal{opacity:1!important;transform:none!important}
+      html[dir="rtl"] h1,html[dir="rtl"] .lead{text-align:right}
     }
     @media(max-width:390px){
       .container{width:calc(100% - 24px)}.brand{max-width:120px}.repo-filters{grid-template-columns:1fr}
