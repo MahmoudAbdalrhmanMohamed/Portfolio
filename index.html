@@ -40,10 +40,53 @@ footer{color:#8d8a80;border-top:1px solid #26262a}button.lang{font:inherit;font-
 <section id="contact" class="contact"><div class="w"><h2 data-i="hContact">Let's work together.</h2><p class="lead" data-i="pContact">Open to Full-Stack roles, and freelance projects. LinkedIn is the fastest way to reach me.</p><a class="big" href="https://www.linkedin.com/in/mahmoud-full-stack" target="_blank" rel="noopener">Message me on LinkedIn →</a><div class="cta"><a class="btn" href="mailto:mahnoudhouda5632523@gmail.com">Email me</a><a class="btn ghost" href="https://www.linkedin.com/in/mahmoud-full-stack" target="_blank" rel="noopener">LinkedIn</a><a class="btn ghost" href="https://github.com/MahmoudAbdalrhmanMohamed" target="_blank" rel="noopener">GitHub</a></div></div></section>
 </main><footer><div class="w">© <span id="y"></span> Mahmoud Abdelrahman</div></footer>
 <script>
-const T={ar:{h1:"مطوّر Full-Stack. Vue و Nuxt قدّام، و NestJS و Node ورا.",sub:"الـ Frontend هو شغلي اليومي من 2022. جانب الـ Backend موجود في شغلي بالقوات المسلحة (أدوات Node.js داخلية)، وفي المشاريع تحت: API بـ NestJS و PostgreSQL، ومدير مهام بـ Node و MongoDB، وResux، Framework كتبته من الـ Compiler لفوق.",hire:"وظّفني",cv:"حمّل السيرة الذاتية",avail:"متاح لوظايف Full-Stack والعمل الحر",hResux:"Resux: Framework بيكمّل من حيث وقف السيرفر بدل ما يشغّل التطبيق من الأول.",lResux:"أغلب الـ Frameworks بتبعت HTML وبعدين بتشغّل التطبيق كله تاني في المتصفح. Resux بيسجّل حالة الصفحة على السيرفر، والمتصفح بيكمّل منها لما حد يتفاعل. أنا عملت الـ Compiler والـ Runtime والـ File-based Routing والـ CLI والاختبارات.",hWork:"أعمال مختارة",hExp:"الخبرة",hRepos:"المزيد على GitHub",hContact:"خلينا نشتغل مع بعض.",pContact:"متاح لوظايف Full-Stack و Frontend والمشاريع الحرة. أسرع طريقة للتواصل هي LinkedIn."}};
-const E={};document.querySelectorAll("[data-i]").forEach(e=>E[e.dataset.i]=e.textContent);
-let L=localStorage.getItem("lang")||"en";
-function ap(x){L=x;localStorage.setItem("lang",x);document.documentElement.lang=x;document.documentElement.dir=x==="ar"?"rtl":"ltr";document.querySelectorAll("[data-i]").forEach(e=>{const k=e.dataset.i;e.textContent=x==="ar"&&T.ar[k]?T.ar[k]:E[k]});document.getElementById("lang").textContent=x==="en"?"AR":"EN"}
+const M={
+"Work":"الأعمال","Experience":"الخبرة","Hire me":"وظّفني",
+"Open to Full-Stack roles, and freelance":"متاح لوظائف Full-Stack والعمل الحر",
+"Full-Stack developer. Vue and Nuxt up front, NestJS and Node behind it.":"مطوّر Full-Stack. Vue وNuxt في الواجهة، وNestJS وNode في الخلفية.",
+"Frontend is what I do day to day, since 2022. The backend side is in a job building internal Node.js tools at the Armed Forces, and in the projects below: a NestJS and PostgreSQL API, a Node and MongoDB task manager, and Resux, a framework I wrote from the compiler up.":"أعمل في Frontend يوميًا منذ 2022. أما جانب Backend فمصدره عملي في بناء أدوات Node.js داخلية في القوات المسلحة، والمشاريع أدناه: واجهة API بـ NestJS وPostgreSQL، ومدير مهام بـ Node وMongoDB، وResux، وهو إطار عمل كتبته بدءًا من المترجم.",
+"building frontends professionally since":"أبني واجهات Frontend باحتراف منذ",
+"Resux, stable release on npm":"Resux، إصدار مستقر على npm",
+"tests in the Resux release workflow":"اختبارًا ضمن مسار إصدار Resux",
+"bytes in the Resux resume script":"بايت هو حجم سكربت الاستئناف في Resux",
+"Open source · v1.1.0 stable":"مفتوح المصدر · الإصدار المستقر v1.1.0",
+"Resux: a web framework that resumes instead of re-running.":"Resux: إطار عمل ويب يستأنف التشغيل بدل إعادته.",
+"Most frameworks send HTML and then run your whole app again in the browser. Resux serializes the page state on the server, and the browser picks up from there when someone interacts. I built the compiler, the runtime, file-based routing, the CLI, and the test suite.":"تُرسل معظم أطر العمل HTML ثم تعيد تشغيل التطبيق كاملًا في المتصفح. أما Resux فيحفظ حالة الصفحة على الخادم، ويكمل المتصفح من هناك عند أول تفاعل. بنيتُ المترجم ووقت التشغيل والتوجيه المعتمد على الملفات وأداة سطر الأوامر ومجموعة الاختبارات.",
+"<b>Server</b> renders HTML and writes the state into the page":"<b>الخادم</b> يعرض HTML ويكتب الحالة داخل الصفحة",
+"<b>Browser</b> loads a small resume script (4,928 bytes)":"<b>المتصفح</b> يحمّل سكربت استئناف صغيرًا (4,928 بايت)",
+"<b>On interaction</b> the handler loads and continues where the server stopped":"<b>عند التفاعل</b> يُحمَّل المعالج ويكمل من حيث توقف الخادم",
+"<b>924</b> tests in the release workflow":"<b>924</b> اختبارًا في مسار الإصدار",
+"<b>MIT</b> licensed, on npm with provenance":"<b>MIT</b> ترخيص مفتوح، ومنشور على npm مع إثبات المصدر",
+"<b>SFC</b> Vue-like single-file components":"<b>SFC</b> مكوّنات ملف واحد بأسلوب Vue",
+"<b>SSR</b> with Nitro and H3":"<b>SSR</b> عبر Nitro وH3",
+"Read the docs":"اقرأ التوثيق","Demo shop":"متجر تجريبي","Source":"الشيفرة المصدرية",
+"Selected work":"أعمال مختارة",
+"NestJS REST backend with Prisma and PostgreSQL. JWT auth with Passport, per-user ownership guards on projects and tasks, project completion and overdue metrics, Swagger docs, multi-stage Docker build.":"واجهة خلفية REST بـ NestJS مع Prisma وPostgreSQL. مصادقة JWT عبر Passport، وحماية ملكية لكل مستخدم على المشاريع والمهام، ومقاييس إنجاز المشاريع والتأخر، وتوثيق Swagger، وبناء Docker متعدد المراحل.",
+"TaskFlow (Node and MongoDB)":"TaskFlow (Node وMongoDB)",
+"Task manager. Node.js and Express REST API, MongoDB with Mongoose, pagination, request validation, central error handling. Containerized with Docker and deployed.":"مدير مهام. واجهة REST بـ Node.js وExpress، وMongoDB مع Mongoose، وترقيم الصفحات، والتحقق من الطلبات، ومعالجة مركزية للأخطاء. مُحزَّم بـ Docker ومنشور.",
+"Book store":"متجر الكتب",
+"Download and reading platform built with on-demand asset loading, lazy-loaded media and caching.":"منصة تنزيل وقراءة بتحميل الموارد عند الحاجة، وتحميل مؤجل للوسائط، وتخزين مؤقت.",
+"Comics platform":"منصة القصص المصورة",
+"Comic reader with simplified navigation, modular components and Pinia state management.":"قارئ قصص مصورة بتنقل مبسّط ومكوّنات قابلة لإعادة الاستخدام وإدارة حالة بـ Pinia.",
+"Bilingual (English and Arabic) corporate site for a healthcare supplier in Saudi Arabia, Egypt and the UAE. Localized routing, lazy-loaded media and fonts, and SEO metadata.":"موقع شركة ثنائي اللغة (العربية والإنجليزية) لمورّد رعاية صحية في السعودية ومصر والإمارات. توجيه حسب اللغة، وتحميل مؤجل للوسائط والخطوط، وبيانات SEO وصفية.",
+"Source →":"الشيفرة المصدرية ←","Live site →":"الموقع المباشر ←",
+"Sep 2025 – now":"سبتمبر 2025 – الآن","Aug 2024 – Apr 2026":"أغسطس 2024 – أبريل 2026","Apr 2023 – Jun 2024":"أبريل 2023 – يونيو 2024","Jun 2022 – Apr 2023":"يونيو 2022 – أبريل 2023",
+"Frontend Developer":"مطوّر Frontend","Web and IT Support":"دعم الويب وتقنية المعلومات",
+"YouLearnt · Manchester, UK":"YouLearnt · مانشستر، المملكة المتحدة","Megatron Software · Cairo":"Megatron Software · القاهرة","Egyptian Armed Forces · Cairo":"القوات المسلحة المصرية · القاهرة","Freelance":"عمل حر",
+"Performance work on image loading, lazy loading and fonts. Accessibility to WCAG guidelines, JSON-LD structured data for SEO, and source maps for production debugging.":"العمل على أداء تحميل الصور والتحميل المؤجل والخطوط. إمكانية الوصول وفق إرشادات WCAG، وبيانات JSON-LD المنظمة لتحسين SEO، وخرائط المصدر لتتبع أخطاء الإنتاج.",
+"Fixed crashes and tuned performance. Built Tailwind dashboards. Added PWA features and multilingual support.":"إصلاح الأعطال وتحسين الأداء. بناء لوحات تحكم بـ Tailwind. إضافة ميزات PWA ودعم تعدد اللغات.",
+"Internal Node.js tools that automated reporting. Frontend fixes on production web pages.":"أدوات Node.js داخلية أتمتت إعداد التقارير، وإصلاحات Frontend على صفحات ويب قيد الإنتاج.",
+"Frontend development for clients.":"تطوير واجهات Frontend للعملاء.",
+"More on GitHub":"المزيد على GitHub",
+"Let's work together.":"لنعمل معًا.",
+"Open to Full-Stack roles, and freelance projects. LinkedIn is the fastest way to reach me.":"متاح لوظائف Full-Stack وFrontend والمشاريع الحرة. أسرع طريقة للتواصل هي LinkedIn.",
+"Message me on LinkedIn →":"راسلني على LinkedIn ←","Email me":"راسلني بالبريد"
+};
+const S="nav a,.avail span,h1,h2,h3,p,dt,dd,li,.when,a.btn,a.big,a.lnk";
+const els=[...document.querySelectorAll(S)].filter(e=>M[e.innerHTML.trim()]!==undefined).map(e=>[e,e.innerHTML]);
+const iso=h=>h.split(/(<[^>]+>)/).map(p=>p[0]==="<"?p:p.replace(/[A-Za-z][A-Za-z0-9.+#_\-]*(?: [A-Za-z0-9][A-Za-z0-9.+#_\-]*)*/g,"<bdi>$&</bdi>")).join("");
+let L="en";try{L=localStorage.getItem("lang")==="ar"?"ar":"en"}catch(_){}
+function ap(x){L=x;try{localStorage.setItem("lang",x)}catch(_){}document.documentElement.lang=x;document.documentElement.dir=x==="ar"?"rtl":"ltr";els.forEach(([e,o])=>{e.innerHTML=x==="ar"?iso(M[o.trim()]):o});document.getElementById("lang").textContent=x==="en"?"AR":"EN"}
 document.getElementById("lang").onclick=()=>ap(L==="en"?"ar":"en");ap(L);
 document.getElementById("y").textContent=new Date().getFullYear();
 if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
