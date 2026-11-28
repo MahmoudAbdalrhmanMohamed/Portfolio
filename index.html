@@ -62,7 +62,7 @@ const M={
 "Read the docs":"اقرأ التوثيق","Demo shop":"متجر تجريبي","Source":"الشيفرة المصدرية",
 "Selected work":"أعمال مختارة",
 "NestJS REST backend with Prisma and PostgreSQL. JWT auth with Passport, per-user ownership guards on projects and tasks, project completion and overdue metrics, Swagger docs, multi-stage Docker build.":"Backend بنمط REST بـ NestJS مع Prisma وPostgreSQL. مصادقة JWT عبر Passport، وحماية الملكية لكل مستخدم على المشاريع والمهام، ومقاييس إنجاز المشاريع والتأخر، وتوثيق Swagger، وبناء Docker متعدد المراحل.",
-"TaskFlow (Node and MongoDB)":"TaskFlow (Node وMongoDB)",
+"TaskFlow (Node and MongoDB)":"TaskFlow بـ Node وMongoDB",
 "Task manager. Node.js and Express REST API, MongoDB with Mongoose, pagination, request validation, central error handling. Containerized with Docker and deployed.":"مدير مهام. واجهة REST بـ Node.js وExpress، وMongoDB مع Mongoose، وPagination، والتحقق من الطلبات، ومعالجة مركزية للأخطاء. مُحزَّم بـ Docker ومنشور.",
 "Book store":"متجر الكتب",
 "Download and reading platform built with on-demand asset loading, lazy-loaded media and caching.":"منصة تنزيل وقراءة بـ On-demand Loading للموارد، وLazy Loading للوسائط، وCaching.",
@@ -84,7 +84,7 @@ const M={
 };
 const S="nav a,.avail span,h1,h2,h3,p,dt,dd,li,.when,a.btn,a.big,a.lnk";
 const els=[...document.querySelectorAll(S)].filter(e=>M[e.innerHTML.trim()]!==undefined).map(e=>[e,e.innerHTML]);
-const iso=h=>h.split(/(<[^>]+>)/).map(p=>p[0]==="<"?p:p.replace(/[A-Za-z][A-Za-z0-9.+#_\-]*(?: [A-Za-z0-9][A-Za-z0-9.+#_\-]*)*/g,"<bdi>$&</bdi>")).join("");
+const iso=h=>h.split(/(<[^>]+>)/).map(p=>p[0]==="<"?p:p.replace(/[A-Za-z][A-Za-z0-9.+#_\-]*(?: [A-Za-z0-9][A-Za-z0-9.+#_\-]*)*/g,m=>{const x=m.replace(/[.\-_]+$/,"");return "<bdi>"+x+"</bdi>"+m.slice(x.length)})).join("");
 let L="en";try{L=localStorage.getItem("lang")==="ar"?"ar":"en"}catch(_){}
 function ap(x){L=x;try{localStorage.setItem("lang",x)}catch(_){}document.documentElement.lang=x;document.documentElement.dir=x==="ar"?"rtl":"ltr";els.forEach(([e,o])=>{e.innerHTML=x==="ar"?iso(M[o.trim()]):o});document.getElementById("lang").textContent=x==="en"?"AR":"EN"}
 document.getElementById("lang").onclick=()=>ap(L==="en"?"ar":"en");ap(L);
