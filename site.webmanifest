@@ -1,12 +1,12 @@
 {
-  "name": "Mahmoud Abdelrahman \u2014 Full Stack Developer",
+  "name": "Mahmoud Abdelrahman | Full-Stack Developer",
   "short_name": "Mahmoud Dev",
   "start_url": "/Portfolio/",
   "scope": "/Portfolio/",
   "display": "standalone",
-  "background_color": "#020617",
-  "theme_color": "#020617",
-  "description": "Portfolio of Mahmoud Abdelrahman, Full Stack Developer specializing in Vue.js, Nuxt.js, Node.js, NestJS, performance, accessibility, and SEO.",
+  "background_color": "#0c0c0d",
+  "theme_color": "#0c0c0d",
+  "description": "Portfolio of Mahmoud Abdelrahman, Full-Stack developer: Vue, Nuxt, NestJS, Node.js, and the Resux framework.",
   "icons": [
     {
       "src": "./favicon.svg",
