@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mahmoudabdalrhmanmohamed.github.io/Portfolio/sitemap.xml
