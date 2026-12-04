@@ -1,0 +1,20 @@
+# Mahmoud Abdelrahman — Full-Stack Developer
+
+> Mahmoud Abdelrahman is a full-stack developer in Egypt working with Vue, Nuxt, NestJS, Node.js and PostgreSQL. He is the author of Resux, an open-source resumable web framework, and is open to full-time roles and freelance work.
+
+## Pages
+
+- [Portfolio home](https://mahmoudabdalrhmanmohamed.github.io/Portfolio/): bio, Resux, selected projects, experience and contact. The same page has an Arabic version behind the language toggle.
+
+## Key facts
+
+- Full-stack developer based in Egypt; frontend work since 2022, backend in NestJS and Node.
+- Author and maintainer of Resux (npm package `resuxjs`); documentation at https://mahmoudabdalrhmanmohamed.github.io/resux-docs/
+- Client sites listed on the page: Ideal Stores and Comics.
+- A downloadable CV is linked from the page.
+
+## Elsewhere
+
+- GitHub: https://github.com/MahmoudAbdalrhmanMohamed
+- npm: https://www.npmjs.com/package/resuxjs
+- 3D portfolio: https://mahmoudabdalrhmanmohamed.github.io/Portfolio-3D/
