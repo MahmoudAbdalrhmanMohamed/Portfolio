@@ -4,7 +4,7 @@
 
 ## Pages
 
-- [Portfolio home](https://mahmoudabdalrhmanmohamed.github.io/Portfolio/): bio, Resux, selected projects, experience and contact. The same page has an Arabic version behind the language toggle.
+- [Portfolio home](https://mahmoud-abdelrahman.vercel.app/): bio, Resux, selected projects, experience and contact. The same page has an Arabic version behind the language toggle.
 
 ## Key facts
 
@@ -17,4 +17,4 @@
 
 - GitHub: https://github.com/MahmoudAbdalrhmanMohamed
 - npm: https://www.npmjs.com/package/resuxjs
-- 3D portfolio: https://mahmoudabdalrhmanmohamed.github.io/Portfolio-3D/
+- 3D portfolio: https://mahmoud-abdelrahman-3d.vercel.app/
